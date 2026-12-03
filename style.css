@@ -1,0 +1,42 @@
+/*
+3. Alinhamento com Flexbox:
+○ Configure o <header> com display: flex; para alinhar o título/logo e o menu de
+navegação (<nav>) horizontalmente.
+○ Organize os 3 cards de programação lado a lado utilizando display: flex; e
+espaçamento adequado (gap).
+○ Organize os 2 cards de palestrantes lado a lado utilizando display: flex;.
+4. Estilização de Box Model:
+○ Nos cards (programação e palestrantes), aplique border: 1px solid #DCE3EA;,
+border-radius: 10px; e padding interno adequado para que o texto não encoste nas
+bordas.
+○ Nos botões de ação, aplique border-radius: 6px; e espaçamento interno
+confortável.
+5. Interatividade (:hover):
+○ Configure o estado :hover dos links do menu para alterar a cor do texto para
+#F5A623.
+○ Configure o estado :hover dos botões para alterar a cor de fundo para #E09612. */
+
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+#primeira-parte{
+    display: flex;
+    justify-content: space-between;
+    background-color: aqua;
+}
+
+.listas1{
+    display: flex;
+    list-style: none;
+    gap: 10px; 
+    background-color: blue;
+}
+
+#palestrantes{
+    display: flex;
+    background-color: blueviolet;
+}
+
