@@ -26,17 +26,36 @@ confortável.
     display: flex;
     justify-content: space-between;
     background-color: aqua;
+    padding: 10px 30px;
 }
 
 .listas1{
     display: flex;
     list-style: none;
     gap: 10px; 
-    background-color: blue;
+    color: blue;
+    font-size: 25px;
+    text-decoration: none;
+    color: black;
+    justify-content: center;
+    align-items: center;
+}
+
+.listas1:hover{
+    color: blue;
 }
 
 #palestrantes{
     display: flex;
-    background-color: blueviolet;
 }
 
+img{
+    width: 100px;
+    height: 100px;
+
+
+}
+
+a{
+    text-decoration: none;
+}
